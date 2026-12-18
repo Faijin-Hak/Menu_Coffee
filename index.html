@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf5ec">
+<title>Drink Menu | RJD Frothy Friend’s Cafe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="all" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="hot" viewBox="0 0 24 24"><path d="M3 9h14v5q0 5-5 5H8q-5 0-5-5zM17 10h2a3 3 0 0 1 0 6h-2M2 22h17M7 6C9 4 5 4 7 2m5 4c2-2-2-2 0-4"/></symbol>
+<symbol id="cold" viewBox="0 0 24 24"><path d="M12 2v20M3 7l18 10M3 17 21 7M9 4l3 3 3-3M9 20l3-3 3 3M3 11l4-1-1-4M18 18l-1-4 4-1M3 13l4 1-1 4M18 6l-1 4 4 1"/></symbol>
+<symbol id="soda" viewBox="0 0 24 24"><path d="M5 8h14l-2 14H7zM4 8h16M12 8l2-5 5-1M6 14q3-2 6 0t6 0M10 17h.1M14 19h.1"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+</defs></svg>
+<header>
+<div class="brand"><img src="images/logo.png" alt="" width="40" height="40">RJD Frothy Friend’s Cafe</div>
+<h1>Our Menu</h1>
+</header>
+<nav aria-label="Drink categories"></nav>
+<main>
+  <div id="grid">
+    <!-- Put photos in images/ and change the src below. Match the file extension and capitalization. -->
+
+    <!-- Hot Coffee -->
+    <button class="card" data-category="hot" aria-haspopup="dialog">
+      <img src="images/nato.jpg" alt="Frappuccino">
+    </button>
+    <button class="card" data-category="hot" aria-haspopup="dialog">
+      <img src="images/Amirecano.png" alt="Americano">
+    </button>
+    <button class="card" data-category="hot" aria-haspopup="dialog">
+      <img src="images/cappuccino.png" alt="Cappuccino">
+    </button>
+    <button class="card" data-category="hot" aria-haspopup="dialog">
+      <img src="images/cappuccino.png" alt="Café Latte">
+    </button>
+    <button class="card" data-category="hot" aria-haspopup="dialog">
+      <img src="images/mocha.jpg" alt="Mocha">
+    </button>
+    <button class="card" data-category="hot" aria-haspopup="dialog">
+      <img src="images/caramel.png" alt="Caramel Macchiato">
+    </button>
+    <button class="card" data-category="hot" aria-haspopup="dialog">
+      <img src="images/Tea.jpg" alt="Tea with Milk">
+    </button>
+
+    <!-- Cold -->
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold1.png" alt="Agave Matcha">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold2.png" alt="Iced Coffee Matcha">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/matcha-latte.png" alt="Matcha Latte">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold4.png" alt="Strawberry Matcha">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold5.png" alt="Cookies n’ Cream Matcha">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold14.png" alt="Sea Salt Matcha">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold8.png" alt="Dark Chocolate">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold9.png" alt="Nutella Coffee Latte">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold10.png" alt="Iced Spanish Latte">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold11.png" alt="Iced Caramel Macchiato">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold12.png" alt="Iced Coffee Mocha">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold13.png" alt="Iced Americano">
+    </button>
+    <button class="card" data-category="cold" aria-haspopup="dialog">
+      <img src="images/cold6.png" alt="Iced Biscoff Latte">
+    </button>
+
+    <!-- Fruit Soda -->
+    <button class="card" data-category="soda" aria-haspopup="dialog">
+      <img src="images/lemon.jpg" alt="Lemon Soda">
+    </button>
+    <button class="card" data-category="soda" aria-haspopup="dialog">
+      <img src="images/red.jpg" alt="Strawberry Soda">
+    </button>
+    <button class="card" data-category="soda" aria-haspopup="dialog">
+      <img src="images/blue.png" alt="Blueberry Soda">
+    </button>
+    <button class="card" data-category="soda" aria-haspopup="dialog">
+      <img src="images/violate.jpg" alt="Grape Soda">
+    </button>
+    <button class="card" data-category="soda" aria-haspopup="dialog">
+      <img src="images/green.jpg" alt="Green Apple Soda">
+    </button>
+    <button class="card" data-category="soda" aria-haspopup="dialog">
+      <img src="images/white.jpg" alt="Lychee Soda">
+    </button>
+  </div>
+</main>
+<dialog aria-labelledby="name">
+<button id="closeBtn" aria-label="Close"><svg><use href="#close"/></svg></button>
+<div id="details"></div>
+</dialog>
+<script src="prices.js"></script>
+<script src="menu.js"></script>
+</body></html>
